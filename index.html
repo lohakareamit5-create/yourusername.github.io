@@ -2,51 +2,147 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Website</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #101827;
-            color: white;
-            text-align: center;
-        }
-        header {
-            padding: 60px 20px;
-            background: linear-gradient(135deg, #2563eb, #9333ea);
-        }
-        h1 { font-size: 40px; }
-        section { padding: 30px 20px; }
-        .card {
-            background: #263750;
-            margin: 15px auto;
-            padding: 20px;
-            max-width: 500px;
-            border-radius: 15px;
-        }
-    </style>
-</head>
-<body>
-    <header>
-        <h1>Hello, Welcome!</h1>
-        <p>Welcome to My Personal Website</p>
-    </header>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
 
-    <section>
-        <div class="card">
-            <h2>About Me</h2>
-            <p>Welcome to my personal website.</p>
-        </div>
-        <div class="card">
-            <h2>My Projects</h2>
-            <p>Here you can see my projects.</p>
-        </div>
-        <div class="card">
-            <h2>Contact</h2>
-            <p>Thank you for visiting!</p>
-        </div>
-    </section>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 22px 8%;
+    background: #111c30;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg,#172554,#581c87);
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero span {
+    color: #38bdf8;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #dbeafe;
+}
+
+section {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #172338;
+    max-width: 650px;
+    margin: 15px auto;
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid #263b5c;
+}
+
+.card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111c30;
+    color: #94a3b8;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>MY WEBSITE</h2>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+    </div>
+</nav>
+
+<div class="hero" id="home">
+    <h1>Hello, I'm <span>Your Name</span></h1>
+    <p>Welcome to My Personal Website</p>
+    <p>Explore My World and My Projects</p>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>Hello! Welcome to my personal website.
+        This is where I share my interests,
+        education and creative projects.</p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>My Education</h2>
+    <div class="card">
+        <p>My Education and Learning Journey</p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="card">
+        <p>My Creative and Technical Projects</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 My Personal Website</p>
+    <p>Thank You For Visiting!</p>
+</footer>
+
 </body>
 </html>
